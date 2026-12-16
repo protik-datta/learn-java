@@ -1,3 +1,5 @@
+package corejava;
+
 public class PrimitiveVsReference {
   public static void main(String[] args) {
 

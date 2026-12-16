@@ -1,3 +1,4 @@
+package corejava;
 // Import Scanner class to take input from the user.
 import java.util.Scanner;
 

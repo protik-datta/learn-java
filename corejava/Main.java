@@ -1,3 +1,5 @@
+package corejava;
+
 public class Main {
 
   // The main() method is the entry point of a Java application.
