@@ -1,0 +1,12 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Topic 116 - JavaFX Application Thread",
+            "request": "launch",
+            "mainClass": "T05_JavaFXApplicationThread",
+            "vmArgs": "--module-path ${userHome}/Library/Java/openjfx-25.0.5.1 --add-modules javafx.controls --enable-native-access=javafx.graphics"
+        }
+    ]
+}
