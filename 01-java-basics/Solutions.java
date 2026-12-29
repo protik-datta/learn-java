@@ -1,10 +1,10 @@
 // Topic - Solutions | Answers 01-16
 // What - These answers match Practice.java question numbers.
 // Why - Comparing actual runs helps you locate errors in your own solution.
-// Run from this topic folder after the JDK 25 setup in T02.
+// Run from this topic folder after the JDK 25 setup in JavaAndTools.
 // Compile - javac -d /tmp/learn-java-classes Solutions.java
 // Run - java -cp /tmp/learn-java-classes Solutions
-// Create the output directory first. See T02 for Windows commands.
+// Create the output directory first. See JavaAndTools for Windows commands.
 
 // Attempt Practice.java first. The answers below run in question order. Questions 11-13 read
 // input; the other answers use fixed values. Each Q label matches the question in
@@ -23,8 +23,8 @@ public class Solutions {
         System.out.println("Q01 Input: 2 pens at 10 taka; processing: multiply; output: 20 taka.");
         System.out.println("Q02 JDK has development tools; JRE has runtime libraries and JVM.");
         System.out.println("JVM runs bytecode.");
-        System.out.println("javac -d /tmp/learn-java-classes T03_FirstProgram.java");
-        System.out.println("java -cp /tmp/learn-java-classes T03_FirstProgram");
+        System.out.println("javac -d /tmp/learn-java-classes FirstProgram.java");
+        System.out.println("java -cp /tmp/learn-java-classes FirstProgram");
         System.out.println("Q03");
         System.out.println("Hello, Java!");
         System.out.println("Bring your student ID.");
@@ -131,8 +131,8 @@ public class Solutions {
  * Q01 Input: 2 pens at 10 taka; processing: multiply; output: 20 taka.
  * Q02 JDK has development tools; JRE has runtime libraries and JVM.
  * JVM runs bytecode.
- * javac -d /tmp/learn-java-classes T03_FirstProgram.java
- * java -cp /tmp/learn-java-classes T03_FirstProgram
+ * javac -d /tmp/learn-java-classes FirstProgram.java
+ * java -cp /tmp/learn-java-classes FirstProgram
  * Q03
  * Hello, Java!
  * Bring your student ID.

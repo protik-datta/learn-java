@@ -7,12 +7,12 @@
 - Teach the approved topics in order. Cover every point named in each lesson. Keep supporting syntax to one line when it must appear early. Use short, plain English. Explain package or import syntax in one line where first used.
 
 ## Folder contents
-- One numbered `Tnn_Name.java` per lesson, `Practice.java`, `Solutions.java` with matching easy-to-medium question numbers, and one `<folder>-notes.pdf`.
+- One `Name.java` per lesson without a number prefix, `Practice.java`, `Solutions.java` with matching easy-to-medium question numbers, and one `<folder>-notes.pdf`.
 
 ## Topic files (phases 01–13)
 - Header: topic, what, why, and how to run.
 - 3–4 examples per file, from simple to real-life. Each example shows a different point of the lesson. Do not add filler examples.
-- One public class matching the filename, with `main` calling a clearly named method per example. Give other top-level classes a topic prefix so names never clash within a folder.
+- One public class matching the filename, with `main` calling a clearly named method per example. Append `Demo` to the class name and filename stem if the name would clash with a Java or JavaFX type, a Java keyword, or another class in the folder. Give other top-level classes a topic prefix so names never clash within a folder.
 - Explain important lines with brief comments.
 - Put each example's captured output in a comment directly below that example, taken from a real run.
 - End with a common-mistakes comment. Show compile errors only as commented-out code.

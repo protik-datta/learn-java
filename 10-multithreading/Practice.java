@@ -17,7 +17,7 @@ public class Practice {
         System.out.println("Question 4 - Medium - "
                 + "Interrupt a sleeping task or its next sleep. Join it and print its final isAlive().");
         System.out.println("Question 5 - Easy - "
-                + "In T05, which thread adds the scores? How should it send the total to the label?");
+                + "In JavaFXApplicationThread, which thread adds the scores? How should it send the total to the label?");
         System.out.println("Question 6 - Medium - "
                 + "Use a fixed pool of two for jobs A, B and C. Close it and wait for completion.");
         System.out.println("Question 7 - Medium - "
@@ -32,7 +32,7 @@ public class Practice {
     // Question 2 - Easy - Implement Runnable to print a course code. Call one task directly twice.
     // Question 3 - Easy - Give a thread the name Lab. Print the current thread name using run(), then start() and join().
     // Question 4 - Medium - Interrupt a sleeping task or its next sleep. Join it and print its final isAlive().
-    // Question 5 - Easy - In T05, which thread adds the scores? How should it send the total to the label?
+    // Question 5 - Easy - In JavaFXApplicationThread, which thread adds the scores? How should it send the total to the label?
     // Question 6 - Medium - Use a fixed pool of two for jobs A, B and C. Close it and wait for completion.
     // Question 7 - Medium - Trace two readers of 10 who each add 2 to their copy. Print the expected and lost-update totals.
     // Question 8 - Medium - Two threads each add 2 to a shared total of 10. Use a synchronized method and print the result.

@@ -1,7 +1,7 @@
 /*
  * Solutions | Generics and collections
  * Run from this folder with JDK 25: javac Solutions.java && java Solutions
- * Uses T04_GenericBox.java from this folder.
+ * Uses GenericBox.java from this folder.
  */
 // Imports let us use these java.util types by their short names.
 import java.util.ArrayList;
@@ -79,7 +79,7 @@ public class Solutions {
     // Question 2 - Topic 100
     private static void checkedText() {
         System.out.println("Question 2 - Checked text");
-        T04_GenericBox<String> course = new T04_GenericBox<>("CSE110");
+        GenericBox<String> course = new GenericBox<>("CSE110");
         // course.set(110); // The setter requires a String.
         System.out.println("Length = " + course.get().length());
     }
@@ -90,8 +90,8 @@ public class Solutions {
     // Question 3 - Topic 101
     private static void assignSeat() {
         System.out.println("Question 3 - Two type arguments");
-        T04_GenericBox<String> room = new T04_GenericBox<>("B2");
-        T04_GenericBox<Integer> seat = new T04_GenericBox<>(12);
+        GenericBox<String> room = new GenericBox<>("B2");
+        GenericBox<Integer> seat = new GenericBox<>(12);
         System.out.println(room.get() + " seat " + seat.get());
     }
     // Output (JDK 25)
@@ -164,10 +164,10 @@ public class Solutions {
     // Question 8 - Topic 106
     private static void repairWrite() {
         System.out.println("Question 8 - Repair a raw write");
-        T04_GenericBox<String> code = new T04_GenericBox<>("A");
-        // T04_GenericBox alias = code; // Raw alias loses the type check.
+        GenericBox<String> code = new GenericBox<>("A");
+        // GenericBox alias = code; // Raw alias loses the type check.
         // alias.set(9); // Unchecked write. A later String read could fail.
-        T04_GenericBox<String> alias = code;
+        GenericBox<String> alias = code;
         alias.set("9");
         System.out.println("Code = " + code.get());
     }
@@ -175,16 +175,16 @@ public class Solutions {
     // Question 8 - Repair a raw write
     // Code = 9
 
-    private static void copyScore(T04_GenericBox<? extends Integer> source,
-                                  T04_GenericBox<? super Integer> destination) {
+    private static void copyScore(GenericBox<? extends Integer> source,
+                                  GenericBox<? super Integer> destination) {
         destination.set(source.get()); // Read an Integer and write it to the destination.
     }
 
     // Question 9 - Topic 107
     private static void transferScore() {
         System.out.println("Question 9 - Copy a score");
-        T04_GenericBox<Integer> score = new T04_GenericBox<>(91);
-        T04_GenericBox<Number> report = new T04_GenericBox<>(0);
+        GenericBox<Integer> score = new GenericBox<>(91);
+        GenericBox<Number> report = new GenericBox<>(0);
         copyScore(score, report);
         System.out.println("Report = " + report.get());
     }
@@ -195,8 +195,8 @@ public class Solutions {
     // Question 10 - Topic 108
     private static void compareClasses() {
         System.out.println("Question 10 - Runtime classes");
-        T04_GenericBox<String> label = new T04_GenericBox<>("5");
-        T04_GenericBox<Integer> number = new T04_GenericBox<>(5);
+        GenericBox<String> label = new GenericBox<>("5");
+        GenericBox<Integer> number = new GenericBox<>(5);
         // Erasure leaves one box class. The values keep their own classes.
         System.out.println(label.getClass() == number.getClass());
         System.out.println(label.get().getClass().getSimpleName());
@@ -208,16 +208,16 @@ public class Solutions {
     // String
     // Integer
 
-    private static void print(T04_GenericBox<?> box) {
+    private static void print(GenericBox<?> box) {
         System.out.println(box.get());
     }
 
     // Question 11 - Topic 109
     private static void printBoxes() {
         System.out.println("Question 11 - One print method");
-        // Both parameter types erase to T04_GenericBox. One method covers both.
-        print(new T04_GenericBox<>("Desk"));
-        print(new T04_GenericBox<>(6));
+        // Both parameter types erase to GenericBox. One method covers both.
+        print(new GenericBox<>("Desk"));
+        print(new GenericBox<>(6));
     }
     // Output (JDK 25)
     // Question 11 - One print method

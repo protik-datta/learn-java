@@ -6,7 +6,7 @@ Source is the 12-page EWU *CSE110 Object Oriented Programming* Summer 2026 outli
 
 The course has 3 theory credits and 1.5 lab credits, with three hours a week for each over 13 weeks. EWU lists CSE103 as its prerequisite. This repo starts with the basics so a first-time programmer can follow it independently.
 
-**How to read this checklist.** L1–L23 are outline lectures. Lab 1–8 follow the sequence in the outline. MP is the mini project. 📘 marks a prerequisite and explains why it is needed. Related details share a lesson when they serve one main concept. File numbering starts at `T01` inside each folder. An ID ending in `A` is an added lesson; it takes the next file number in its folder, in table order. Each folder also has `Practice.java`, `Solutions.java`, and `<folder>-notes.pdf`.
+**How to read this checklist.** L1–L23 are outline lectures. Lab 1–8 follow the sequence in the outline. MP is the mini project. 📘 marks a prerequisite and explains why it is needed. Related details share a lesson when they serve one main concept. Follow the table order within each folder. An ID ending in `A` marks an added lesson. Lesson filenames match their public classes and have no number prefix. Each folder also has `Practice.java`, `Solutions.java`, and `<folder>-notes.pdf`.
 
 ## Folder index
 
@@ -33,32 +33,32 @@ Use current files and the latest verification report for progress after this sna
 
 | ID | Lesson and approved coverage | Source |
 |---:|---|---|
-| 001 | **Course overview and programming fundamentals** · `T01_CourseAndProgramming.java`. Course objectives, theory and lab structure, programming, input/processing/output, identifying what a problem asks for. | L1 |
-| 002 | **Java and development tools** · `T02_JavaAndTools.java`. Java, JDK/JRE/JVM, source and bytecode, platform independence, JDK 25 installation and version checks, terminal or IDE. | L1 |
-| 003 | **First Java program** · `T03_FirstProgram.java`. Source filename, class, `main`, statements, braces, semicolons, comments, `javac`, `java`, basic compile errors. | L1, Lab 1 |
-| 004 | **Identifiers, variables, and constants** · `T04_VariablesAndConstants.java`. Names and keywords, declaration, initialization, assignment and reassignment, `final`. | L1, Lab 1 |
-| 005 | **Primitive types and literals** · `T05_PrimitiveTypes.java`. `byte`, `short`, `int`, `long`, `float`, `double`, `char`, `boolean`, basic sizes and ranges, numeric suffixes, character and boolean literals. | L1, Lab 1 |
-| 006 | **Basic strings and text comparison** · `T06_Strings.java`. Declaration, literals, concatenation, escapes, `char` versus `String`, `equals()` for content and why `==` can give the wrong answer for matching text. | 📘 Text is needed for console input, object fields, file I/O, and JavaFX. |
-| 007 | **Arithmetic and assignment operators** · `T07_Arithmetic.java`. Arithmetic, integer division, remainder, compound assignment, increment/decrement, expression order and precedence. | L1, Lab 1 |
-| 008 | **Relational and logical operators** · `T08_RelationalAndLogical.java`. Equality, inequality, ordering comparisons, AND/OR/NOT, boolean expressions. | L2, Lab 1 |
-| 009 | **Basic type conversion** · `T09_TypeConversion.java`. Automatic numeric conversion, explicit casts, loss of fractions, compatible assignments. | 📘 Numeric calculations and method arguments require compatible types. |
-| 010 | **Console output** · `T10_ConsoleOutput.java`. `print`, `println`, basic `printf`, variables and expressions. | Lab 1 |
-| 011 | **Console input with Scanner** · `T11_ConsoleInput.java`. Read whole numbers, decimals, words and full lines. Explain the leftover newline and give one line about the import. | Lab 1 |
-| 012 | **Elementary programming problems** · `T12_ElementaryProblems.java`. Identify inputs, select types, translate a formula, display and check results with sample inputs. | Lab 1 |
+| 001 | **Course overview and programming fundamentals** · `CourseAndProgramming.java`. Course objectives, theory and lab structure, programming, input/processing/output, identifying what a problem asks for. | L1 |
+| 002 | **Java and development tools** · `JavaAndTools.java`. Java, JDK/JRE/JVM, source and bytecode, platform independence, JDK 25 installation and version checks, terminal or IDE. | L1 |
+| 003 | **First Java program** · `FirstProgram.java`. Source filename, class, `main`, statements, braces, semicolons, comments, `javac`, `java`, basic compile errors. | L1, Lab 1 |
+| 004 | **Identifiers, variables, and constants** · `VariablesAndConstants.java`. Names and keywords, declaration, initialization, assignment and reassignment, `final`. | L1, Lab 1 |
+| 005 | **Primitive types and literals** · `PrimitiveTypes.java`. `byte`, `short`, `int`, `long`, `float`, `double`, `char`, `boolean`, basic sizes and ranges, numeric suffixes, character and boolean literals. | L1, Lab 1 |
+| 006 | **Basic strings and text comparison** · `Strings.java`. Declaration, literals, concatenation, escapes, `char` versus `String`, `equals()` for content and why `==` can give the wrong answer for matching text. | 📘 Text is needed for console input, object fields, file I/O, and JavaFX. |
+| 007 | **Arithmetic and assignment operators** · `Arithmetic.java`. Arithmetic, integer division, remainder, compound assignment, increment/decrement, expression order and precedence. | L1, Lab 1 |
+| 008 | **Relational and logical operators** · `RelationalAndLogical.java`. Equality, inequality, ordering comparisons, AND/OR/NOT, boolean expressions. | L2, Lab 1 |
+| 009 | **Basic type conversion** · `TypeConversion.java`. Automatic numeric conversion, explicit casts, loss of fractions, compatible assignments. | 📘 Numeric calculations and method arguments require compatible types. |
+| 010 | **Console output** · `ConsoleOutput.java`. `print`, `println`, basic `printf`, variables and expressions. | Lab 1 |
+| 011 | **Console input with Scanner** · `ConsoleInput.java`. Read whole numbers, decimals, words and full lines. Explain the leftover newline and give one line about the import. | Lab 1 |
+| 012 | **Elementary programming problems** · `ElementaryProblems.java`. Identify inputs, select types, translate a formula, display and check results with sample inputs. | Lab 1 |
 
 ## 02-control-flow
 
 | ID | Lesson and approved coverage | Source |
 |---:|---|---|
-| 013 | **If** · `T01_IfStatement.java`. Boolean conditions, conditional execution, and what happens when the condition is false. | L2, Lab 1 |
-| 014 | **If-else and the ternary operator** · `T02_IfElseAndTernary.java`. True and false branches. Briefly show `condition ? valueIfTrue : valueIfFalse` for selecting a value. | L2, Lab 1 |
-| 015 | **Else-if ladder** · `T03_ElseIfLadder.java`. Multiple conditions, evaluation order, first matching branch, optional final else. | L2, Lab 1 |
-| 016 | **Nested conditions** · `T04_NestedConditions.java`. Dependent decisions, which else belongs to each if, braces and indentation. | L2, Lab 1 |
-| 017 | **Switch** · `T05_SwitchStatement.java`. `switch`, `case`, `default`, `break`, fall-through. | L2, Lab 1 |
-| 018 | **While** · `T06_WhileLoop.java`. Initialization, condition, counter update, zero iterations and infinite loops. | L2, Lab 2 |
-| 019 | **Do-while** · `T07_DoWhileLoop.java`. Body before condition, at least one iteration, simple repeated input. | L2, Lab 2 |
-| 020 | **For** · `T08_ForLoop.java`. Initialization, condition, update, ascending and descending counters, accumulator, ordinary `break` and `continue`, boundaries. | L2, Lab 2 |
-| 021 | **Nested loops** · `T09_NestedLoops.java`. Outer and inner loops, execution order, rows and columns, number and character patterns. | Lab 2 |
+| 013 | **If** · `IfStatement.java`. Boolean conditions, conditional execution, and what happens when the condition is false. | L2, Lab 1 |
+| 014 | **If-else and the ternary operator** · `IfElseAndTernary.java`. True and false branches. Briefly show `condition ? valueIfTrue : valueIfFalse` for selecting a value. | L2, Lab 1 |
+| 015 | **Else-if ladder** · `ElseIfLadder.java`. Multiple conditions, evaluation order, first matching branch, optional final else. | L2, Lab 1 |
+| 016 | **Nested conditions** · `NestedConditions.java`. Dependent decisions, which else belongs to each if, braces and indentation. | L2, Lab 1 |
+| 017 | **Switch** · `SwitchStatement.java`. `switch`, `case`, `default`, `break`, fall-through. | L2, Lab 1 |
+| 018 | **While** · `WhileLoop.java`. Initialization, condition, counter update, zero iterations and infinite loops. | L2, Lab 2 |
+| 019 | **Do-while** · `DoWhileLoop.java`. Body before condition, at least one iteration, simple repeated input. | L2, Lab 2 |
+| 020 | **For** · `ForLoop.java`. Initialization, condition, update, ascending and descending counters, accumulator, ordinary `break` and `continue`, boundaries. | L2, Lab 2 |
+| 021 | **Nested loops** · `NestedLoops.java`. Outer and inner loops, execution order, rows and columns, number and character patterns. | Lab 2 |
 
 ## 03-methods-and-arrays
 

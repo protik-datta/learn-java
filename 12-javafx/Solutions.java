@@ -5,7 +5,7 @@ The first four results describe the window at launch.
 
 How to run
 From 12-javafx in a macOS or Linux shell, use JDK 25 and OpenJFX 25.
-Set FX to the directory with the base, graphics and controls JARs (see T01).
+Set FX to the directory with the base, graphics and controls JARs (see ApplicationStageScene).
 FX="$HOME/Library/Java/openjfx-25.0.5.1"
 OUT=$(mktemp -d)
 javac --module-path "$FX" --add-modules javafx.controls -d "$OUT" Solutions.java

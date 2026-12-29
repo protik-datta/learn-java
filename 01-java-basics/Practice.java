@@ -1,17 +1,17 @@
 // Topic - Practice | Questions 01-16
 // What - Practice applies the ideas from Topics 001-012.
 // Why - Solving exercises yourself checks your understanding.
-// Run from this topic folder after the JDK 25 setup in T02.
+// Run from this topic folder after the JDK 25 setup in JavaAndTools.
 // Compile - javac -d /tmp/learn-java-classes Practice.java
 // Run - java -cp /tmp/learn-java-classes Practice
-// Create the output directory first. See T02 for Windows commands.
+// Create the output directory first. See JavaAndTools for Windows commands.
 
 // All questions use only this folder. Answer in your own .java scratch files outside this
-// repository. Use the starter structure from T03. The runner below prints instructions only.
+// repository. Use the starter structure from FirstProgram. The runner below prints instructions only.
 // Your solutions will have their own output.
 // Q01 (Easy). Explain input, processing, and output for buying 2 pens at 10 taka each.
 // Q02 (Easy). Explain JDK, JRE, and JVM. Write the commands to compile and run
-// T03_FirstProgram with class files outside the repository.
+// FirstProgram with class files outside the repository.
 // Q03 (Easy). Print Hello, Java! and then print a campus notice on a second line.
 // Q04 (Easy). Declare age as 18, change it to 19, and declare MAX_SEATS as a final int with
 // value 30. Print both values. Explain why 2age and class are invalid variable names.
@@ -44,7 +44,7 @@ public class Practice {
         // Simple example: a fixed value can be displayed directly.
         System.out.println("Practice contains 16 questions in the comments above.");
         // Real-life example: a learner follows this study order.
-        System.out.println("Read T01-T12, try each question, then check Solutions.java.");
+        System.out.println("Read lessons 001-012, try each question, then check Solutions.java.");
     }
 }
 
@@ -56,5 +56,5 @@ public class Practice {
  *
  * Expected output (captured from a JDK 25 run; typed input is not echoed)
  * Practice contains 16 questions in the comments above.
- * Read T01-T12, try each question, then check Solutions.java.
+ * Read lessons 001-012, try each question, then check Solutions.java.
  */

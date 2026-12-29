@@ -3,7 +3,7 @@
  * Run with JDK 25 from this folder.
  * javac Solutions.java
  * java Solutions
- * Question 5 explains T05. Question 6 can print jobs in any order.
+ * Question 5 explains JavaFXApplicationThread. Question 6 can print jobs in any order.
  */
 
 // Imports let us refer to pool and lock classes by their short names.
@@ -84,10 +84,10 @@ public class Solutions {
     // Timer stopped
     // Alive = false
 
-    // In T05, which thread adds the scores? How should it send the total to the label?
+    // In JavaFXApplicationThread, which thread adds the scores? How should it send the total to the label?
     private static void question5() {
         System.out.println("Question 5 - Easy");
-        // This is a reading question. Run T05 for the live JavaFX update.
+        // This is a reading question. Run JavaFXApplicationThread for the live JavaFX update.
         System.out.println("The worker adds the scores.");
         System.out.println("Platform.runLater(() -> status.setText(\"Total = \" + total));");
         System.out.println("The JavaFX Application Thread runs the queued update.");

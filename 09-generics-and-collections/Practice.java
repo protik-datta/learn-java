@@ -10,10 +10,10 @@ public class Practice {
         System.out.println("Box a fare of 7.5 as Double and a trip count of 4 as Integer.");
         System.out.println("Multiply them and identify where unboxing occurs.");
         System.out.println("Question 2 - Checked text");
-        System.out.println("Use T04_GenericBox<String> to store \"CSE110\". Print its length");
+        System.out.println("Use GenericBox<String> to store \"CSE110\". Print its length");
         System.out.println("without a cast. Explain why setting 110 would fail.");
         System.out.println("Question 3 - Two type arguments");
-        System.out.println("Create separate T04_GenericBox objects for room \"B2\" and seat 12.");
+        System.out.println("Create separate GenericBox objects for room \"B2\" and seat 12.");
         System.out.println("Use the diamond operator. Print the room and seat.");
         System.out.println("Question 4 - Locker");
         System.out.println("Define a generic locker with a private field, constructor, getter and");
@@ -56,10 +56,10 @@ public class Practice {
     // Box a fare of 7.5 as Double and a trip count of 4 as Integer.
     // Multiply them and identify where unboxing occurs.
     // Question 2 - Checked text
-    // Use T04_GenericBox<String> to store "CSE110". Print its length
+    // Use GenericBox<String> to store "CSE110". Print its length
     // without a cast. Explain why setting 110 would fail.
     // Question 3 - Two type arguments
-    // Create separate T04_GenericBox objects for room "B2" and seat 12.
+    // Create separate GenericBox objects for room "B2" and seat 12.
     // Use the diamond operator. Print the room and seat.
     // Question 4 - Locker
     // Define a generic locker with a private field, constructor, getter and

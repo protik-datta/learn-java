@@ -1,7 +1,7 @@
 /*
 JavaFX practice - easy (1 to 4) and medium (5 to 8)
 Run this list, then build the eight parts in one Application of your own.
-Use the setup in T01 for your window. Compare each part with Solutions.
+Use the setup in ApplicationStageScene for your window. Compare each part with Solutions.
 
 From 12-javafx with JDK 25
 OUT=$(mktemp -d)
